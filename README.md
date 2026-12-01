@@ -16,7 +16,7 @@ Fonts load from Google Fonts. Offline, the page falls back to Georgia and system
 
 | File | What it holds |
 |---|---|
-| `index.html` | All content: hero, about, four projects, process, contact |
+| `index.html` | All content: hero, about, eight projects, process, contact |
 | `style.css` | All styling. Colors, fonts and spacing are variables at the top |
 | `script.js` | Scroll reveal, theme toggle, footer year |
 | `photo.png` | Portrait shown in About. Replace the file (keep the name) to change it |
