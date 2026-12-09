@@ -1,17 +1,19 @@
-/* ---------- Design tokens: change these to re-theme ---------- */
+/* ---------- Design tokens: change these to re-theme ----------
+   Palette: forged iron, emerald cloak, gold trim. */
 :root {
-  --paper:  #F3EFE4;   /* neutral base */
-  --paper-2:#EAE5D6;
-  --ink:    #16171A;   /* text + dark section */
-  --muted:  #57544B;   /* secondary text */
-  --rule:   #CFC9B8;   /* hairlines, grid */
-  --accent: #C52F14;   /* the one accent (on paper) */
-  --accent-hi: #FF6B47;/* accent on dark */
-  --grid: rgba(22,23,26,.045);
-  --band-bg: #16171A;  /* contact band */
-  --band-fg: #F3EFE4;
-  --band-muted: #B9B4A5;
-  --band-line: rgba(243,239,228,.2);
+  --paper:  #E7E8E4;   /* polished steel */
+  --paper-2:#DADDD7;
+  --ink:    #0E1311;   /* iron black */
+  --muted:  #4A5550;
+  --rule:   #BFC5BF;
+  --accent: #116B45;   /* emerald (on light) */
+  --accent-hi: #D4AF37;/* gold (on dark) */
+  --gold:   #D4AF37;
+  --grid: rgba(14,19,17,.05);
+  --band-bg: #0E1311;
+  --band-fg: #EEF0EA;
+  --band-muted: #A9B3AD;
+  --band-line: rgba(238,240,234,.2);
   color-scheme: light;
 
   --serif: "Fraunces", Georgia, "Times New Roman", serif;
@@ -23,16 +25,16 @@
 }
 
 :root[data-theme="dark"] {
-  --paper:#121315; --paper-2:#1C1D20; --ink:#ECE7DA; --muted:#A8A395; --rule:#34332F;
-  --accent:#FF6B47; --grid:rgba(236,231,218,.05);
-  --band-bg:#1B1C1F; --band-fg:#ECE7DA; --band-muted:#A8A395; --band-line:rgba(236,231,218,.2);
+  --paper:#0B0F0D; --paper-2:#141A17; --ink:#E6E9E3; --muted:#9CA7A1; --rule:#2A332E;
+  --accent:#3FBF7F; --grid:rgba(230,233,227,.04);
+  --band-bg:#141A17; --band-fg:#E6E9E3; --band-muted:#9CA7A1; --band-line:rgba(230,233,227,.18);
   color-scheme: dark;
 }
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme]) {
-  --paper:#121315; --paper-2:#1C1D20; --ink:#ECE7DA; --muted:#A8A395; --rule:#34332F;
-  --accent:#FF6B47; --grid:rgba(236,231,218,.05);
-  --band-bg:#1B1C1F; --band-fg:#ECE7DA; --band-muted:#A8A395; --band-line:rgba(236,231,218,.2);
+  --paper:#0B0F0D; --paper-2:#141A17; --ink:#E6E9E3; --muted:#9CA7A1; --rule:#2A332E;
+  --accent:#3FBF7F; --grid:rgba(230,233,227,.04);
+  --band-bg:#141A17; --band-fg:#E6E9E3; --band-muted:#9CA7A1; --band-line:rgba(230,233,227,.18);
   color-scheme: dark;
   }
 }
@@ -308,7 +310,7 @@ section { padding-block: clamp(48px, 6.5vw, 88px); }
 .contact-big { font: 400 clamp(2.4rem, 7vw, 5rem)/1.02 var(--serif); letter-spacing: -.03em; margin: 0 0 22px; max-width: 12em; }
 .contact-sub { color: var(--band-muted); max-width: 32em; margin: 0 0 32px; font-size: 1.1rem; }
 .btn-light { background: var(--band-fg); color: var(--band-bg); margin-bottom: 56px; font-size: clamp(.95rem, 2.4vw, 1.1rem); overflow-wrap: anywhere; }
-.btn-light:hover { background: var(--accent-hi); color: #16171A; }
+.btn-light:hover { background: var(--accent-hi); color: #0E1311; }
 .contact-big em { color: var(--accent-hi); }
 .links { list-style: none; margin: 0; padding: 0; }
 .links li { display: grid; gap: 4px 24px; padding: 20px 0; border-top: 1px solid var(--band-line); }
@@ -331,7 +333,7 @@ section { padding-block: clamp(48px, 6.5vw, 88px); }
 @keyframes marquee { from { transform: translateX(0); } to { transform: translateX(-50%); } }
 @keyframes rise  { from { transform: translateY(105%); opacity: 0; } to { transform: none; opacity: 1; } }
 @keyframes fade  { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
-@keyframes pulse { 0% { box-shadow: 0 0 0 0 rgba(197,47,20,.5); } 70%,100% { box-shadow: 0 0 0 10px rgba(197,47,20,0); } }
+@keyframes pulse { 0% { box-shadow: 0 0 0 0 rgba(17,107,69,.5); } 70%,100% { box-shadow: 0 0 0 10px rgba(17,107,69,0); } }
 
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
@@ -341,30 +343,66 @@ section { padding-block: clamp(48px, 6.5vw, 88px); }
 /* If JS is off, never hide content */
 .no-js .reveal { opacity: 1; transform: none; }
 
-/* ---------- Alternating dark bands ---------- */
+/* ---------- Alternating dark bands (forged iron, gold trim) ---------- */
 /* Redefine the tokens inside a band so every component flips automatically. */
 .band-dark {
-  --paper: #16171A; --paper-2: #202125; --ink: #F3EFE4; --muted: #B9B4A5; --rule: #3A3935;
-  --accent: #FF6B47; --grid: rgba(243,239,228,.035);
+  --paper: #111714; --paper-2: #1A221E; --ink: #EEF0EA; --muted: #A9B3AD; --rule: #2E3833;
+  --accent: #D4AF37; --grid: rgba(238,240,234,.03);
   background-color: var(--paper);
   background-image:
+    radial-gradient(120% 80% at 100% 0%, rgba(17,107,69,.22), transparent 60%),
     linear-gradient(to right, var(--grid) 1px, transparent 1px),
     linear-gradient(to bottom, var(--grid) 1px, transparent 1px);
-  background-size: 32px 32px;
+  background-size: auto, 32px 32px, 32px 32px;
   color: var(--ink);
+  border-top: 1px solid rgba(212,175,55,.35);
+  border-bottom: 1px solid rgba(212,175,55,.35);
 }
-:root[data-theme="dark"] .band-dark { --paper: #1F2024; --paper-2: #2A2B30; --rule: #45443F; }
-@media (prefers-color-scheme: dark) { :root:not([data-theme]) .band-dark { --paper: #1F2024; --paper-2: #2A2B30; --rule: #45443F; } }
+:root[data-theme="dark"] .band-dark { --paper: #18201C; --paper-2: #222B26; --rule: #3A453F; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme]) .band-dark { --paper: #18201C; --paper-2: #222B26; --rule: #3A453F; } }
 
-/* ---------- Coral contact band ---------- */
-.band-coral {
-  --band-bg: #C2361B; --band-fg: #FBF6EC; --band-muted: #F6D9CF; --band-line: rgba(251,246,236,.35); --accent-hi: #16171A;
+/* Gold gets a metallic sheen on big display words */
+.band-dark .sec-head h2 em, .band-cloak .contact-big em, .hero h1 em {
+  background: linear-gradient(100deg, var(--accent) 0%, color-mix(in srgb, var(--accent) 55%, #fff) 45%, var(--accent) 70%);
+  -webkit-background-clip: text; background-clip: text; color: transparent;
+  padding-right: .08em;
 }
-:root[data-theme="dark"] .band-coral { --band-bg: #B23219; }
-.band-coral .sec-no { color: var(--band-muted); }
-.band-coral .contact-big em { color: #16171A; }
-.band-coral .btn-light { background: #16171A; color: #FBF6EC; }
-.band-coral .btn-light:hover { background: #FBF6EC; color: #16171A; }
-.band-coral .links a:hover { color: #16171A; }
-.band-coral :focus-visible { outline-color: #FBF6EC; }
-.foot { background: #16171A; color: #B9B4A5; border-top: 0; }
+.band-dark .sec-head h2 em { --accent: #D4AF37; }
+
+/* Hero and ribbon details */
+.id-card { box-shadow: 10px 10px 0 var(--accent), 10px 10px 0 1px var(--gold); }
+.ribbon { background: #0E1311; color: #EEF0EA; border-block: 1px solid var(--gold); }
+.ribbon span::after { color: var(--gold); }
+.card:hover, .card:focus-within { box-shadow: 8px 8px 0 var(--accent); }
+.talk:hover, .btn:hover { background: var(--accent); color: #fff; }
+
+/* ---------- Emerald cloak contact band ---------- */
+.band-cloak {
+  --band-bg: #0B3524; --band-fg: #F1EEE4; --band-muted: #BFD3C6; --band-line: rgba(212,175,55,.35); --accent-hi: #D4AF37; --accent: #D4AF37;
+  background-image: radial-gradient(90% 120% at 0% 100%, rgba(212,175,55,.12), transparent 60%);
+  border-top: 2px solid var(--gold);
+}
+.band-cloak .sec-no { color: var(--gold); }
+.band-cloak .btn-light { background: var(--gold); color: #0E1311; }
+.band-cloak .btn-light:hover { background: #F1EEE4; color: #0B3524; }
+.band-cloak :focus-visible { outline-color: var(--gold); }
+.foot { background: #0E1311; color: #A9B3AD; border-top: 1px solid rgba(212,175,55,.35); }
+
+/* Hero: iron throne room. Emerald glow, gold trim. */
+.hero.band-dark { border-top: 0; background-image:
+    radial-gradient(70% 90% at 85% 30%, rgba(17,107,69,.45), transparent 65%),
+    linear-gradient(to right, var(--grid) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--grid) 1px, transparent 1px);
+  background-size: auto, 32px 32px, 32px 32px; }
+.hero .dot { background: var(--gold); }
+.hero .id-card { box-shadow: 10px 10px 0 #116B45, 10px 10px 0 1px var(--gold); border-color: rgba(212,175,55,.45); }
+.hero .btn { background: var(--gold); color: #0E1311; }
+.hero .btn:hover { background: #EEF0EA; color: #0E1311; }
+
+/* Top bar in forged iron */
+.top { --paper: #0E1311; --ink: #EEF0EA; --muted: #A9B3AD; --rule: rgba(212,175,55,.35); --accent: #D4AF37;
+  background: color-mix(in srgb, #0E1311 92%, transparent); color: var(--ink); }
+.top .talk:hover { background: var(--gold); color: #0E1311; border-color: var(--gold); }
+
+/* Ribbon in emerald so it separates the iron hero from the work */
+.ribbon { background: #0B3524; border-block: 1px solid var(--gold); }
