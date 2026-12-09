@@ -26,13 +26,15 @@
   <a class="skip" href="#main">Skip to content</a>
 
   <header class="top">
-    <a class="mark" href="#top" aria-label="P. Tarun Sai, back to top">PTS<span>.</span></a>
+    <a class="mark" href="#top" aria-label="P. Tarun Sai, back to top">tarun<span>.</span></a>
     <nav aria-label="Sections">
+      <a href="#work">Work</a>
       <a href="#about">About</a>
-      <a href="#projects">Projects</a>
+      <a href="#journey">Journey</a>
+      <a href="#toolkit">Toolkit</a>
       <a href="#certifications">Certifications</a>
-      <a href="#contact">Contact</a>
     </nav>
+    <a class="talk" href="#contact">Let's talk <span aria-hidden="true">↗</span></a>
     <button class="theme" type="button" id="theme" aria-label="Switch between light and dark theme">
       <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="12" cy="12" r="8" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 4a8 8 0 0 1 0 16z" fill="currentColor"/></svg>
     </button>
@@ -41,232 +43,238 @@
   <main id="main">
     <!-- HERO -->
     <section class="hero wrap" id="top">
-      <p class="label"><span class="dot" aria-hidden="true"></span>Open to Data Analyst roles &amp; internships</p>
-      <h1>
-        <span class="line">P. Tarun</span>
-        <span class="line">Sai<span class="accent">,</span> <em>data analyst.</em></span>
-      </h1>
-      <p class="lede">I clean messy data, ask it plain questions, and report back what it says. SQL first, then Python, Excel and Power BI.</p>
+      <div class="hero-meta">
+        <p class="label">Data analyst &amp; curious question-asker</p>
+        <p class="label">Proddatur, Andhra Pradesh, India</p>
+      </div>
 
-      <figure class="chart" aria-label="Decorative bar chart with the last bar highlighted">
-        <svg viewBox="0 0 600 220" role="img" aria-hidden="true" preserveAspectRatio="xMidYMax meet">
-          <g class="axis">
-            <line x1="0" y1="200" x2="600" y2="200"/>
-            <line x1="0" y1="150" x2="600" y2="150" class="faint"/>
-            <line x1="0" y1="100" x2="600" y2="100" class="faint"/>
-            <line x1="0" y1="50"  x2="600" y2="50"  class="faint"/>
-          </g>
-          <g class="bars">
-            <rect x="20"  y="150" width="34" height="50"  style="--i:0"/>
-            <rect x="70"  y="120" width="34" height="80"  style="--i:1"/>
-            <rect x="120" y="135" width="34" height="65"  style="--i:2"/>
-            <rect x="170" y="95"  width="34" height="105" style="--i:3"/>
-            <rect x="220" y="110" width="34" height="90"  style="--i:4"/>
-            <rect x="270" y="70"  width="34" height="130" style="--i:5"/>
-            <rect x="320" y="85"  width="34" height="115" style="--i:6"/>
-            <rect x="370" y="55"  width="34" height="145" style="--i:7"/>
-            <rect x="420" y="65"  width="34" height="135" style="--i:8"/>
-            <rect x="470" y="35"  width="34" height="165" style="--i:9"/>
-            <rect x="520" y="12"  width="34" height="188" style="--i:10" class="hot"/>
-          </g>
-        </svg>
-        <figcaption><span>Fig. 00</span> Class of 2026. The last bar is the one I'm working on.</figcaption>
-      </figure>
+      <div class="hero-grid">
+        <div class="hero-text">
+          <p class="hello"><span class="dot" aria-hidden="true"></span>Hi, I'm P. Tarun Sai.</p>
+          <h1>
+            <span class="line">Messy data.</span>
+            <span class="line">Clear <em>answers.</em></span>
+          </h1>
+          <p class="lede">I clean messy data, ask it plain questions, and report back what it says. SQL first, then Python, Excel and Power BI.</p>
+          <div class="cta">
+            <a class="btn" href="#work">Explore my work <span aria-hidden="true">↗</span></a>
+            <a class="btn-ghost" href="https://www.linkedin.com/in/tarun-sai-p/" rel="noopener">View résumé <span aria-hidden="true">→</span></a>
+          </div>
+          <ul class="socials">
+            <li><a href="https://github.com/Tarun-Sai99" rel="noopener">GitHub <span aria-hidden="true">↗</span></a></li>
+            <li><a href="https://www.linkedin.com/in/tarun-sai-p/" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></li>
+          </ul>
+        </div>
+
+        <figure class="id-card">
+          <p class="label id-top"><span>The analyst behind the charts</span><span aria-hidden="true">+</span></p>
+          <img src="photo.png" width="400" height="400" alt="Portrait of P. Tarun Sai outdoors, in front of green hills">
+          <p class="id-badge"><span class="label">Currently</span><b>Open to Data Analyst roles</b></p>
+          <figcaption>
+            <b>P. Tarun Sai</b>
+            <span>B.Tech CSE (Data Science), Class of 2026</span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- RIBBON -->
+    <div class="ribbon" aria-hidden="true">
+      <div class="ribbon-track">
+        <span>SQL</span><span>Python</span><span>Excel</span><span>Power BI</span><span>Data cleaning</span><span>Dashboards</span><span>Storytelling with data</span>
+        <span>SQL</span><span>Python</span><span>Excel</span><span>Power BI</span><span>Data cleaning</span><span>Dashboards</span><span>Storytelling with data</span>
+      </div>
+    </div>
+
+    <!-- WORK -->
+    <section class="work wrap" id="work">
+      <header class="sec-head reveal">
+        <p class="sec-no">01 / Selected work</p>
+        <h2>From raw data.<br><em>To real findings.</em></h2>
+        <p class="sec-note">Eight public repos across SQL, Excel, Power BI and Python. Each one starts from raw data and ends with findings.</p>
+      </header>
+
+      <ol class="cards">
+        <li class="card reveal">
+          <a class="card-img" href="https://github.com/Tarun-Sai99/f1-performance-analysis-mysql" tabindex="-1" aria-hidden="true"><img src="images/f1.webp" width="1000" height="523" alt="" loading="lazy"></a>
+          <div class="card-body">
+            <p class="card-no">01 / Project</p>
+            <h3><a href="https://github.com/Tarun-Sai99/f1-performance-analysis-mysql">Formula 1 Performance Analysis</a></h3>
+            <p>Audits and cleans 114,000 rows of Formula 1 race data (1950 to 2026) into a typed relational model, then answers 22 questions about drivers, teams and how races are won.</p>
+            <p class="stat"><strong>36→55%</strong> <small>pole-to-win rate</small></p>
+            <ul class="chips"><li>MySQL 8</li><li>CTEs</li><li>Window functions</li><li>Python</li></ul>
+          </div>
+        </li>
+        <li class="card reveal">
+          <a class="card-img" href="https://github.com/Tarun-Sai99/marvel-dc-sql-analysis" tabindex="-1" aria-hidden="true"><img src="images/marvel-dc.webp" width="1000" height="523" alt="" loading="lazy"></a>
+          <div class="card-body">
+            <p class="card-no">02 / Project</p>
+            <h3><a href="https://github.com/Tarun-Sai99/marvel-dc-sql-analysis">Marvel vs DC Characters</a></h3>
+            <p>Cleans and analyses about 23,000 comic book characters from the Marvel and DC wikias, using SQL for every step and Python only for the charts.</p>
+            <p class="stat"><strong>~30%</strong> <small>female share, stalled</small></p>
+            <ul class="chips"><li>MySQL</li><li>Regex cleaning</li><li>Python</li></ul>
+          </div>
+        </li>
+        <li class="card reveal">
+          <a class="card-img" href="https://github.com/Tarun-Sai99/historical-events-excel-analysis" tabindex="-1" aria-hidden="true"><img src="images/historical-events.webp" width="1000" height="523" alt="" loading="lazy"></a>
+          <div class="card-body">
+            <p class="card-no">03 / Project</p>
+            <h3><a href="https://github.com/Tarun-Sai99/historical-events-excel-analysis">Historical Events Timeline</a></h3>
+            <p>Profiles, cleans and visualises 1,088 major world events from 2600 BC to 2022, ending in an interactive dashboard with slicers.</p>
+            <p class="stat"><strong>55%</strong> <small>events after 1945</small></p>
+            <ul class="chips"><li>Excel</li><li>Power Query</li><li>PivotTables</li><li>Slicers</li></ul>
+          </div>
+        </li>
+        <li class="card reveal">
+          <a class="card-img" href="https://github.com/Tarun-Sai99/video-game-sales-analysis" tabindex="-1" aria-hidden="true"><img src="images/video-games.webp" width="1000" height="523" alt="" loading="lazy"></a>
+          <div class="card-body">
+            <p class="card-no">04 / Project</p>
+            <h3><a href="https://github.com/Tarun-Sai99/video-game-sales-analysis">Video Game Sales</a></h3>
+            <p>Analyses global video game sales from 1971 to 2018 end to end in Excel, from profiling and Power Query cleaning to PivotCharts and a slicer-driven dashboard.</p>
+            <p class="stat"><strong>538M</strong> <small>units, 2008 peak</small></p>
+            <ul class="chips"><li>Excel</li><li>Power Query</li><li>PivotCharts</li><li>Dashboard</li></ul>
+          </div>
+        </li>
+        <li class="card reveal">
+          <a class="card-img" href="https://github.com/Tarun-Sai99/Movie-Industry-Analysis-PowerBI" tabindex="-1" aria-hidden="true"><img src="images/movies.webp" width="1000" height="523" alt="" loading="lazy"></a>
+          <div class="card-body">
+            <p class="card-no">05 / Project</p>
+            <h3><a href="https://github.com/Tarun-Sai99/Movie-Industry-Analysis-PowerBI">Movie Industry Analysis</a></h3>
+            <p>Cleans 7,643 films released from 1980 to 2019 in Power Query, models them as a star schema with six dimension tables, and builds DAX measures for profit, ROI and hit rate across a three-page report.</p>
+            <p class="stat"><strong>83%</strong> <small>median ROI, vs 187% avg</small></p>
+            <ul class="chips"><li>Power BI</li><li>Power Query</li><li>Star schema</li><li>DAX</li></ul>
+          </div>
+        </li>
+        <li class="card reveal">
+          <a class="card-img" href="https://github.com/Tarun-Sai99/Automotive-Analysis-PowerBI" tabindex="-1" aria-hidden="true"><img src="images/automotive.webp" width="1000" height="523" alt="" loading="lazy"></a>
+          <div class="card-body">
+            <p class="card-no">06 / Project</p>
+            <h3><a href="https://github.com/Tarun-Sai99/Automotive-Analysis-PowerBI">Automotive Sales Analysis</a></h3>
+            <p>Cleans 9,576 used-car listings down to 9,223 by removing duplicates and zero prices, then builds a four-page interactive report with slicers, a drill-through brand page and a mobile layout.</p>
+            <p class="stat"><strong>3.6×</strong> <small>full vs front drive price</small></p>
+            <ul class="chips"><li>Power BI</li><li>Power Query (M)</li><li>DAX</li><li>Drill-through</li></ul>
+          </div>
+        </li>
+        <li class="card reveal">
+          <a class="card-img" href="https://github.com/Tarun-Sai99/nasa-mission-analysis-using-python" tabindex="-1" aria-hidden="true"><img src="images/space-missions.webp" width="1000" height="523" alt="" loading="lazy"></a>
+          <div class="card-body">
+            <p class="card-no">07 / Project</p>
+            <h3><a href="https://github.com/Tarun-Sai99/nasa-mission-analysis-using-python">Global Space Missions</a></h3>
+            <p>Profiles, cleans and analyses 4,323 orbital launch attempts by 56 companies and agencies, from Sputnik 1 in 1957 to 2020.</p>
+            <p class="stat"><strong>40→88%</strong> <small>SpaceX success, 5 vs 50 launches</small></p>
+            <ul class="chips"><li>Python</li><li>pandas</li><li>matplotlib</li><li>seaborn</li></ul>
+          </div>
+        </li>
+        <li class="card reveal">
+          <a class="card-img" href="https://github.com/Tarun-Sai99/Music_Trends_Analysis_using_python" tabindex="-1" aria-hidden="true"><img src="images/music-trends.webp" width="1000" height="523" alt="" loading="lazy"></a>
+          <div class="card-body">
+            <p class="card-no">08 / Project</p>
+            <h3><a href="https://github.com/Tarun-Sai99/Music_Trends_Analysis_using_python">100 Years of Music Trends</a></h3>
+            <p>Explores 170,653 Spotify tracks from 1921 to 2020 to measure how music's sound, loudness, length and explicit content changed.</p>
+            <p class="stat"><strong>+7 dB</strong> <small>louder, 1950s to 2000s</small></p>
+            <ul class="chips"><li>Python</li><li>pandas</li><li>matplotlib</li><li>seaborn</li></ul>
+          </div>
+        </li>
+      </ol>
+      <p class="more reveal"><a class="go" href="https://github.com/Tarun-Sai99?tab=repositories">All repos on GitHub <span aria-hidden="true">↗</span></a></p>
     </section>
 
     <!-- ABOUT -->
     <section class="about wrap" id="about">
       <header class="sec-head reveal">
-        <span class="sec-no">01</span>
-        <h2>About</h2>
+        <p class="sec-no">02 / A little about me</p>
+        <h2>Curious by nature.<br><em>Analyst by choice.</em></h2>
       </header>
 
       <div class="about-grid">
         <div class="reveal">
-          <figure class="portrait">
-            <img src="photo.png" width="400" height="400" alt="Portrait of P. Tarun Sai outdoors, in front of green hills" loading="lazy">
-            <figcaption><span>Fig. 01</span> The analyst.</figcaption>
-          </figure>
           <p class="big">B.Tech in Computer Science &amp; Engineering (Data Science) from Mohan Babu University. Graduated May 2026 with a CGPA of 7.94 / 10.</p>
-          <p>I'm looking for Data Analyst roles and internships where the work is turning raw tables into answers someone can act on. My projects follow the same routine each time: profile the data, document what's wrong with it, clean it, then question it.</p>
+          <p>I'm looking for Data Analyst roles and internships where the work is turning raw tables into answers someone can act on.</p>
+          <p>My projects follow the same routine each time: profile the data, document what's wrong with it, clean it, then question it. I'd rather show one honest chart than five pretty ones.</p>
         </div>
-
-        <div class="skills reveal" aria-label="Skills">
-          <h3 class="label">Skills</h3>
-          <ul>
-            <li><b>SQL</b><span>Cleaning, CTEs, window functions</span></li>
-            <li><b>Python</b><span>pandas, matplotlib, seaborn</span></li>
-            <li><b>Excel</b><span>Power Query, PivotTables</span></li>
-            <li><b>Power BI</b><span>Power Query, DAX, dashboards</span></li>
-          </ul>
-
-          <h3 class="label community-label">Community</h3>
-          <div class="community">
-            <b>Member, AWS Cloud Club</b>
-            <span>Mohan Babu University</span>
-            <span class="when">Jul 2024 – Apr 2026</span>
-            <p>Attended AWS workshops on cloud and data services.</p>
-          </div>
-        </div>
+        <dl class="stats reveal">
+          <div><dt>Data projects, start to finish</dt><dd>8</dd></div>
+          <div><dt>Rows of data cleaned and analysed</dt><dd>330K+</dd></div>
+          <div><dt>Verified certifications</dt><dd>7</dd></div>
+          <div><dt>B.Tech CGPA, out of 10</dt><dd>7.94</dd></div>
+        </dl>
       </div>
     </section>
 
-    <!-- PROJECTS -->
-    <section class="projects wrap" id="projects">
+    <!-- JOURNEY -->
+    <section class="journey wrap" id="journey">
       <header class="sec-head reveal">
-        <span class="sec-no">02</span>
-        <h2>Projects</h2>
-        <p class="sec-note">Eight public repos across SQL, Excel, Power BI and Python. Each one starts from raw data and ends with findings.</p>
+        <p class="sec-no">03 / The journey</p>
+        <h2>Always learning.<br><em>Always analysing.</em></h2>
       </header>
 
-      <ol class="ledger">
-        <li class="row reveal">
-          <span class="idx">P1</span>
-          <div class="body">
-            <h3><a href="https://github.com/Tarun-Sai99/f1-performance-analysis-mysql">Formula 1 Performance Analysis</a></h3>
-            <p class="tools">MySQL 8 · CTEs · Window functions · Python</p>
-            <p>Audits and cleans 114,000 rows of Formula 1 race data (1950 to 2026) into a typed relational model, then answers 22 questions about drivers, teams and how races are won. The main finding: pole position matters more than ever, with the pole sitter winning 55% of hybrid-era races against 36% in 1980 to 1999.</p>
-            <a class="thumb" href="https://github.com/Tarun-Sai99/f1-performance-analysis-mysql" tabindex="-1" aria-hidden="true"><img src="images/f1.webp" width="1000" height="523" alt="" loading="lazy"></a>
-            <a class="go" href="https://github.com/Tarun-Sai99/f1-performance-analysis-mysql">View repo <span aria-hidden="true">↗</span></a>
+      <ol class="timeline">
+        <li class="reveal">
+          <p class="when">2026 – Present</p>
+          <div>
+            <h3>Building a data portfolio <span class="now">Current</span></h3>
+            <p class="where">Self-directed</p>
+            <p>Eight end-to-end analyses on public data, each with a profiling step, a written cleaning log, and findings with their limits.</p>
+            <ul class="chips"><li>SQL</li><li>Python</li><li>Excel</li><li>Power BI</li></ul>
           </div>
-          <p class="stat" aria-hidden="true"><strong>36→55%</strong><small>pole-to-win rate</small></p>
         </li>
-
-        <li class="row reveal">
-          <span class="idx">P2</span>
-          <div class="body">
-            <h3><a href="https://github.com/Tarun-Sai99/marvel-dc-sql-analysis">Marvel vs DC Characters</a></h3>
-            <p class="tools">MySQL · Regex cleaning · Python</p>
-            <p>Cleans and analyses about 23,000 comic book characters from the Marvel and DC wikias, using SQL for every step and Python only for the charts. Marvel is more than twice the size of DC (16,376 characters against 6,896), and the female share of new characters has roughly doubled over the decades but stalled near 30%.</p>
-            <a class="thumb" href="https://github.com/Tarun-Sai99/marvel-dc-sql-analysis" tabindex="-1" aria-hidden="true"><img src="images/marvel-dc.webp" width="1000" height="523" alt="" loading="lazy"></a>
-            <a class="go" href="https://github.com/Tarun-Sai99/marvel-dc-sql-analysis">View repo <span aria-hidden="true">↗</span></a>
+        <li class="reveal">
+          <p class="when">Aug 2022 – May 2026</p>
+          <div>
+            <h3>B.Tech, Computer Science &amp; Engineering (Data Science)</h3>
+            <p class="where">Mohan Babu University, Tirupati</p>
+            <p>Graduated with a CGPA of 7.94 / 10.</p>
           </div>
-          <p class="stat" aria-hidden="true"><strong>~30%</strong><small>female share, stalled</small></p>
         </li>
-
-        <li class="row reveal">
-          <span class="idx">P3</span>
-          <div class="body">
-            <h3><a href="https://github.com/Tarun-Sai99/historical-events-excel-analysis">Historical Events Timeline</a></h3>
-            <p class="tools">Excel · Power Query · PivotTables · Slicers</p>
-            <p>Profiles, cleans and visualises 1,088 major world events from 2600 BC to 2022, ending in an interactive dashboard with slicers. The record leans heavily toward recent history: 55% of events fall after 1945, and Europe accounts for one in four overall.</p>
-            <a class="thumb" href="https://github.com/Tarun-Sai99/historical-events-excel-analysis" tabindex="-1" aria-hidden="true"><img src="images/historical-events.webp" width="1000" height="523" alt="" loading="lazy"></a>
-            <a class="go" href="https://github.com/Tarun-Sai99/historical-events-excel-analysis">View repo <span aria-hidden="true">↗</span></a>
+        <li class="reveal">
+          <p class="when">Jul 2024 – Apr 2026</p>
+          <div>
+            <h3>Member, AWS Cloud Club</h3>
+            <p class="where">Mohan Babu University</p>
+            <p>Attended AWS workshops on cloud and data services.</p>
           </div>
-          <p class="stat" aria-hidden="true"><strong>55%</strong><small>events after 1945</small></p>
-        </li>
-
-        <li class="row reveal">
-          <span class="idx">P4</span>
-          <div class="body">
-            <h3><a href="https://github.com/Tarun-Sai99/video-game-sales-analysis">Video Game Sales</a></h3>
-            <p class="tools">Excel · Power Query · PivotCharts · Dashboard</p>
-            <p>Analyses global video game sales from 1971 to 2018 end to end in Excel, from profiling and Power Query cleaning to PivotCharts and a slicer-driven dashboard. Sales peaked in 2008 at 538 million units, and Sports, Action and Shooter games make up about half of everything sold.</p>
-            <a class="thumb" href="https://github.com/Tarun-Sai99/video-game-sales-analysis" tabindex="-1" aria-hidden="true"><img src="images/video-games.webp" width="1000" height="523" alt="" loading="lazy"></a>
-            <a class="go" href="https://github.com/Tarun-Sai99/video-game-sales-analysis">View repo <span aria-hidden="true">↗</span></a>
-          </div>
-          <p class="stat" aria-hidden="true"><strong>538M</strong><small>units, 2008 peak</small></p>
-        </li>
-
-        <li class="row reveal">
-          <span class="idx">P5</span>
-          <div class="body">
-            <h3><a href="https://github.com/Tarun-Sai99/Movie-Industry-Analysis-PowerBI">Movie Industry Analysis</a></h3>
-            <p class="tools">Power BI · Power Query · Star schema · DAX</p>
-            <p>Cleans 7,643 films released from 1980 to 2019 in Power Query, models them as a star schema with six dimension tables, and builds DAX measures for profit, ROI and hit rate across a three-page report. Blockbusters skew the picture: overall ROI is 187%, but the typical film returns 83%, and mid-budget films ($10M to $40M) return the least.</p>
-            <a class="thumb" href="https://github.com/Tarun-Sai99/Movie-Industry-Analysis-PowerBI" tabindex="-1" aria-hidden="true"><img src="images/movies.webp" width="1000" height="523" alt="" loading="lazy"></a>
-            <a class="go" href="https://github.com/Tarun-Sai99/Movie-Industry-Analysis-PowerBI">View repo <span aria-hidden="true">↗</span></a>
-          </div>
-          <p class="stat" aria-hidden="true"><strong>83%</strong><small>median ROI, vs 187% avg</small></p>
-        </li>
-
-        <li class="row reveal">
-          <span class="idx">P6</span>
-          <div class="body">
-            <h3><a href="https://github.com/Tarun-Sai99/Automotive-Analysis-PowerBI">Automotive Sales Analysis</a></h3>
-            <p class="tools">Power BI · Power Query (M) · DAX · Drill-through</p>
-            <p>Cleans 9,576 used-car listings down to 9,223 by removing duplicates and zero prices, then builds a four-page interactive report with slicers, a drill-through brand page and a mobile layout. Model year drives price more than mileage, and full-drive cars list at 3.6 times the price of front-drive cars.</p>
-            <a class="thumb" href="https://github.com/Tarun-Sai99/Automotive-Analysis-PowerBI" tabindex="-1" aria-hidden="true"><img src="images/automotive.webp" width="1000" height="523" alt="" loading="lazy"></a>
-            <a class="go" href="https://github.com/Tarun-Sai99/Automotive-Analysis-PowerBI">View repo <span aria-hidden="true">↗</span></a>
-          </div>
-          <p class="stat" aria-hidden="true"><strong>3.6×</strong><small>full vs front drive price</small></p>
-        </li>
-
-        <li class="row reveal">
-          <span class="idx">P7</span>
-          <div class="body">
-            <h3><a href="https://github.com/Tarun-Sai99/nasa-mission-analysis-using-python">Global Space Missions</a></h3>
-            <p class="tools">Python · pandas · matplotlib · seaborn</p>
-            <p>Profiles, cleans and analyses 4,323 orbital launch attempts by 56 companies and agencies, from Sputnik 1 in 1957 to 2020. Success rates jumped from 31% in the 1950s to over 90% from the 1970s onward, and new providers learn fast: SpaceX went from 40% after 5 launches to 88% after 50.</p>
-            <a class="thumb" href="https://github.com/Tarun-Sai99/nasa-mission-analysis-using-python" tabindex="-1" aria-hidden="true"><img src="images/space-missions.webp" width="1000" height="523" alt="" loading="lazy"></a>
-            <a class="go" href="https://github.com/Tarun-Sai99/nasa-mission-analysis-using-python">View repo <span aria-hidden="true">↗</span></a>
-          </div>
-          <p class="stat" aria-hidden="true"><strong>40→88%</strong><small>SpaceX success, 5 vs 50 launches</small></p>
-        </li>
-
-        <li class="row reveal">
-          <span class="idx">P8</span>
-          <div class="body">
-            <h3><a href="https://github.com/Tarun-Sai99/Music_Trends_Analysis_using_python">100 Years of Music Trends</a></h3>
-            <p class="tools">Python · pandas · matplotlib · seaborn</p>
-            <p>Explores 170,653 Spotify tracks from 1921 to 2020 to measure how music's sound, loudness, length and explicit content changed. Songs got about 7 dB louder from the 1950s to the 2000s, median length fell from 4.1 minutes in 1989 to 3.2 in 2020, and explicit tracks passed half of 2020 releases.</p>
-            <a class="thumb" href="https://github.com/Tarun-Sai99/Music_Trends_Analysis_using_python" tabindex="-1" aria-hidden="true"><img src="images/music-trends.webp" width="1000" height="523" alt="" loading="lazy"></a>
-            <a class="go" href="https://github.com/Tarun-Sai99/Music_Trends_Analysis_using_python">View repo <span aria-hidden="true">↗</span></a>
-          </div>
-          <p class="stat" aria-hidden="true"><strong>+7 dB</strong><small>louder, 1950s to 2000s</small></p>
         </li>
       </ol>
+    </section>
+
+    <!-- TOOLKIT -->
+    <section class="toolkit wrap" id="toolkit">
+      <header class="sec-head reveal">
+        <p class="sec-no">04 / My toolkit</p>
+        <h2>The right tool.<br><em>For the question.</em></h2>
+      </header>
+      <div class="tool-grid">
+        <div class="tool reveal"><span class="n">01</span><h3>SQL</h3><ul class="chips"><li>MySQL 8</li><li>Data cleaning</li><li>CTEs</li><li>Window functions</li><li>Joins</li><li>Regex</li></ul></div>
+        <div class="tool reveal"><span class="n">02</span><h3>Python</h3><ul class="chips"><li>pandas</li><li>matplotlib</li><li>seaborn</li><li>Jupyter</li></ul></div>
+        <div class="tool reveal"><span class="n">03</span><h3>Excel</h3><ul class="chips"><li>Power Query</li><li>PivotTables</li><li>PivotCharts</li><li>Slicers</li><li>Dashboards</li></ul></div>
+        <div class="tool reveal"><span class="n">04</span><h3>Power BI</h3><ul class="chips"><li>Power Query (M)</li><li>DAX</li><li>Star schema</li><li>Drill-through</li><li>Mobile layout</li></ul></div>
+      </div>
     </section>
 
     <!-- CERTIFICATES -->
     <section class="certs wrap" id="certifications">
       <header class="sec-head reveal">
-        <span class="sec-no">03</span>
-        <h2>Certifications</h2>
+        <p class="sec-no">05 / Always a student</p>
+        <h2>Learning that goes<br><em>into the work.</em></h2>
         <p class="sec-note">Each one links to its public verification page.</p>
       </header>
-      <div class="cert-list">
-        <div class="cert-group reveal">
-          <h3 class="label">Data analytics</h3>
-          <ul>
-            <li><a href="https://www.coursera.org/account/accomplishments/verify/CVE5S3ERBQ58" rel="noopener">Introduction to Data Analytics <span aria-hidden="true">↗</span></a><span class="by">Coursera</span></li>
-          </ul>
-        </div>
-        <div class="cert-group reveal">
-          <h3 class="label">Excel</h3>
-          <ul>
-            <li><a href="https://www.coursera.org/account/accomplishments/verify/J1WFIV3NSRXM" rel="noopener">Excel Basics for Data Analysis <span aria-hidden="true">↗</span></a><span class="by">Coursera</span></li>
-            <li><a href="https://www.coursera.org/account/accomplishments/verify/Z14BRQ5PZ203" rel="noopener">Data Visualization and Dashboards with Excel and Cognos <span aria-hidden="true">↗</span></a><span class="by">Coursera</span></li>
-          </ul>
-        </div>
-        <div class="cert-group reveal">
-          <h3 class="label">SQL</h3>
-          <ul>
-            <li><a href="https://www.coursera.org/account/accomplishments/verify/QI3KIPTJ4D5N" rel="noopener">Databases and SQL for Data Science with Python <span aria-hidden="true">↗</span></a><span class="by">Coursera</span></li>
-            <li><a href="https://verify.letsupgrade.in/certificate/LUESQLAUG1241263" rel="noopener">SQL Bootcamp <span aria-hidden="true">↗</span></a><span class="by">LetsUpgrade</span></li>
-          </ul>
-        </div>
-        <div class="cert-group reveal">
-          <h3 class="label">Python</h3>
-          <ul>
-            <li><a href="https://www.coursera.org/account/accomplishments/verify/X59I7FA2MKSC" rel="noopener">Python for Data Science &amp; AI: Hands-On Development <span aria-hidden="true">↗</span></a><span class="by">Coursera</span></li>
-          </ul>
-        </div>
-        <div class="cert-group reveal">
-          <h3 class="label">Power BI</h3>
-          <ul>
-            <li><a href="https://verify.letsupgrade.in/certificate/LUEDAJUL124488" rel="noopener">Data Analytics using Power BI Bootcamp <span aria-hidden="true">↗</span></a><span class="by">LetsUpgrade</span></li>
-          </ul>
-        </div>
-      </div>
+      <ul class="cert-grid">
+        <li class="reveal"><a href="https://www.coursera.org/account/accomplishments/verify/CVE5S3ERBQ58" rel="noopener"><span class="by">Coursera · Data analytics</span><b>Introduction to Data Analytics</b><span class="verify">Verify credential ↗</span></a></li>
+        <li class="reveal"><a href="https://www.coursera.org/account/accomplishments/verify/QI3KIPTJ4D5N" rel="noopener"><span class="by">Coursera · SQL</span><b>Databases and SQL for Data Science with Python</b><span class="verify">Verify credential ↗</span></a></li>
+        <li class="reveal"><a href="https://verify.letsupgrade.in/certificate/LUESQLAUG1241263" rel="noopener"><span class="by">LetsUpgrade · SQL</span><b>SQL Bootcamp</b><span class="verify">Verify credential ↗</span></a></li>
+        <li class="reveal"><a href="https://www.coursera.org/account/accomplishments/verify/X59I7FA2MKSC" rel="noopener"><span class="by">Coursera · Python</span><b>Python for Data Science &amp; AI: Hands-On Development</b><span class="verify">Verify credential ↗</span></a></li>
+        <li class="reveal"><a href="https://www.coursera.org/account/accomplishments/verify/J1WFIV3NSRXM" rel="noopener"><span class="by">Coursera · Excel</span><b>Excel Basics for Data Analysis</b><span class="verify">Verify credential ↗</span></a></li>
+        <li class="reveal"><a href="https://www.coursera.org/account/accomplishments/verify/Z14BRQ5PZ203" rel="noopener"><span class="by">Coursera · Excel</span><b>Data Visualization and Dashboards with Excel and Cognos</b><span class="verify">Verify credential ↗</span></a></li>
+        <li class="reveal"><a href="https://verify.letsupgrade.in/certificate/LUEDAJUL124488" rel="noopener"><span class="by">LetsUpgrade · Power BI</span><b>Data Analytics using Power BI Bootcamp</b><span class="verify">Verify credential ↗</span></a></li>
+      </ul>
     </section>
 
     <!-- PROCESS -->
     <section class="process wrap" id="process">
       <header class="sec-head reveal">
-        <span class="sec-no">04</span>
-        <h2>How I work</h2>
-        <p class="sec-note">The same four steps in every project. Each links to the real file.</p>
+        <p class="sec-no">06 / How I work</p>
+        <h2>Same four steps.<br><em>Every project.</em></h2>
+        <p class="sec-note">Each step links to the real file.</p>
       </header>
       <ol class="steps">
         <li class="reveal">
@@ -299,13 +307,11 @@
     <!-- CONTACT -->
     <section class="contact" id="contact">
       <div class="wrap">
-        <header class="sec-head reveal">
-          <span class="sec-no">05</span>
-          <h2>Contact</h2>
-        </header>
+        <p class="sec-no reveal">07 / The next good question starts with a hello</p>
         <p class="contact-big reveal">Have data that needs answers? <em>Let's talk.</em></p>
+        <p class="contact-sub reveal">Hiring for a Data Analyst role or internship, or have a dataset worth a closer look? I'd love to hear about it.</p>
+        <a class="btn btn-light reveal" href="mailto:tarunsaipr1@gmail.com">tarunsaipr1@gmail.com <span aria-hidden="true">↗</span></a>
         <ul class="links reveal">
-          <li><span class="label">Email</span><a href="mailto:tarunsaipr1@gmail.com">tarunsaipr1@gmail.com</a></li>
           <li><span class="label">LinkedIn</span><a href="https://www.linkedin.com/in/tarun-sai-p/">linkedin.com/in/tarun-sai-p</a></li>
           <li><span class="label">GitHub</span><a href="https://github.com/Tarun-Sai99">github.com/Tarun-Sai99</a></li>
           <li><span class="label">Location</span><span class="place">Proddatur, Andhra Pradesh, India</span></li>
