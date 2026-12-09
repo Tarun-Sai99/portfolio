@@ -1,15 +1,15 @@
 /* ---------- Design tokens: change these to re-theme ----------
    Palette: forged iron, emerald cloak, gold trim. */
 :root {
-  --paper:  #E7E8E4;   /* polished steel */
-  --paper-2:#DADDD7;
+  --paper:  #EFE6D2;   /* royal parchment */
+  --paper-2:#E5D9BE;
   --ink:    #0E1311;   /* iron black */
-  --muted:  #4A5550;
-  --rule:   #BFC5BF;
+  --muted:  #574E3D;
+  --rule:   #CDBF9F;
   --accent: #116B45;   /* emerald (on light) */
   --accent-hi: #D4AF37;/* gold (on dark) */
   --gold:   #D4AF37;
-  --grid: rgba(14,19,17,.05);
+  --grid: rgba(60,45,20,.05);
   --band-bg: #0E1311;
   --band-fg: #EEF0EA;
   --band-muted: #A9B3AD;
