@@ -44,6 +44,7 @@
   <main id="main">
     <!-- HERO -->
     <section class="hero band-dark" id="top">
+      <canvas class="dots" aria-hidden="true"></canvas>
       <div class="wrap">
         <div class="hero-meta">
           <p class="label">Data analyst &amp; curious question-asker</p>
@@ -78,6 +79,19 @@
             </figcaption>
           </figure>
         </div>
+        <div class="rows">
+          <p class="rows-head"><b>Rows of raw data behind each project</b><span class="rows-key" hidden>Each dot is <span id="rows-unit">250</span> rows</span></p>
+          <ol class="rows-chart">
+            <li><a href="#p-music" data-rows="170653" style="--rows:170653"><span class="pile" aria-hidden="true"></span><b>170,653</b><span class="what">Music trends</span></a></li>
+            <li><a href="#p-f1" data-rows="114000" style="--rows:114000"><span class="pile" aria-hidden="true"></span><b>114,000</b><span class="what">Formula 1</span></a></li>
+            <li><a href="#p-games" data-rows="64016" style="--rows:64016"><span class="pile" aria-hidden="true"></span><b>64,016</b><span class="what">Video games</span></a></li>
+            <li><a href="#p-comics" data-rows="23000" style="--rows:23000"><span class="pile" aria-hidden="true"></span><b>~23,000</b><span class="what">Marvel vs DC</span></a></li>
+            <li><a href="#p-cars" data-rows="9576" style="--rows:9576"><span class="pile" aria-hidden="true"></span><b>9,576</b><span class="what">Used cars</span></a></li>
+            <li><a href="#p-movies" data-rows="7643" style="--rows:7643"><span class="pile" aria-hidden="true"></span><b>7,643</b><span class="what">Movies</span></a></li>
+            <li><a href="#p-space" data-rows="4323" style="--rows:4323"><span class="pile" aria-hidden="true"></span><b>4,323</b><span class="what">Space missions</span></a></li>
+            <li><a href="#p-history" data-rows="1088" style="--rows:1088"><span class="pile" aria-hidden="true"></span><b>1,088</b><span class="what">World events</span></a></li>
+          </ol>
+        </div>
       </div>
     </section>
 
@@ -98,7 +112,7 @@
       </header>
 
       <ol class="cards">
-        <li class="card reveal">
+        <li class="card reveal" id="p-f1">
           <a class="card-img" href="https://github.com/Tarun-Sai99/f1-performance-analysis-mysql" tabindex="-1" aria-hidden="true"><img src="images/f1.webp" width="1000" height="523" alt="" loading="lazy"></a>
           <div class="card-body">
             <p class="card-no">01 / Project</p>
@@ -108,7 +122,7 @@
             <ul class="chips"><li>MySQL 8</li><li>CTEs</li><li>Window functions</li><li>Python</li></ul>
           </div>
         </li>
-        <li class="card reveal">
+        <li class="card reveal" id="p-comics">
           <a class="card-img" href="https://github.com/Tarun-Sai99/marvel-dc-sql-analysis" tabindex="-1" aria-hidden="true"><img src="images/marvel-dc.webp" width="1000" height="523" alt="" loading="lazy"></a>
           <div class="card-body">
             <p class="card-no">02 / Project</p>
@@ -118,7 +132,7 @@
             <ul class="chips"><li>MySQL</li><li>Regex cleaning</li><li>Python</li></ul>
           </div>
         </li>
-        <li class="card reveal">
+        <li class="card reveal" id="p-history">
           <a class="card-img" href="https://github.com/Tarun-Sai99/historical-events-excel-analysis" tabindex="-1" aria-hidden="true"><img src="images/historical-events.webp" width="1000" height="523" alt="" loading="lazy"></a>
           <div class="card-body">
             <p class="card-no">03 / Project</p>
@@ -128,7 +142,7 @@
             <ul class="chips"><li>Excel</li><li>Power Query</li><li>PivotTables</li><li>Slicers</li></ul>
           </div>
         </li>
-        <li class="card reveal">
+        <li class="card reveal" id="p-games">
           <a class="card-img" href="https://github.com/Tarun-Sai99/video-game-sales-analysis" tabindex="-1" aria-hidden="true"><img src="images/video-games.webp" width="1000" height="523" alt="" loading="lazy"></a>
           <div class="card-body">
             <p class="card-no">04 / Project</p>
@@ -138,7 +152,7 @@
             <ul class="chips"><li>Excel</li><li>Power Query</li><li>PivotCharts</li><li>Dashboard</li></ul>
           </div>
         </li>
-        <li class="card reveal">
+        <li class="card reveal" id="p-movies">
           <a class="card-img" href="https://github.com/Tarun-Sai99/Movie-Industry-Analysis-PowerBI" tabindex="-1" aria-hidden="true"><img src="images/movies.webp" width="1000" height="523" alt="" loading="lazy"></a>
           <div class="card-body">
             <p class="card-no">05 / Project</p>
@@ -148,7 +162,7 @@
             <ul class="chips"><li>Power BI</li><li>Power Query</li><li>Star schema</li><li>DAX</li></ul>
           </div>
         </li>
-        <li class="card reveal">
+        <li class="card reveal" id="p-cars">
           <a class="card-img" href="https://github.com/Tarun-Sai99/Automotive-Analysis-PowerBI" tabindex="-1" aria-hidden="true"><img src="images/automotive.webp" width="1000" height="523" alt="" loading="lazy"></a>
           <div class="card-body">
             <p class="card-no">06 / Project</p>
@@ -158,7 +172,7 @@
             <ul class="chips"><li>Power BI</li><li>Power Query (M)</li><li>DAX</li><li>Drill-through</li></ul>
           </div>
         </li>
-        <li class="card reveal">
+        <li class="card reveal" id="p-space">
           <a class="card-img" href="https://github.com/Tarun-Sai99/nasa-mission-analysis-using-python" tabindex="-1" aria-hidden="true"><img src="images/space-missions.webp" width="1000" height="523" alt="" loading="lazy"></a>
           <div class="card-body">
             <p class="card-no">07 / Project</p>
@@ -168,7 +182,7 @@
             <ul class="chips"><li>Python</li><li>pandas</li><li>matplotlib</li><li>seaborn</li></ul>
           </div>
         </li>
-        <li class="card reveal">
+        <li class="card reveal" id="p-music">
           <a class="card-img" href="https://github.com/Tarun-Sai99/Music_Trends_Analysis_using_python" tabindex="-1" aria-hidden="true"><img src="images/music-trends.webp" width="1000" height="523" alt="" loading="lazy"></a>
           <div class="card-body">
             <p class="card-no">08 / Project</p>
@@ -339,5 +353,6 @@
 
   <script>document.documentElement.classList.remove("no-js")</script>
   <script src="script.js"></script>
+  <script src="dots.js"></script>
 </body>
 </html>
