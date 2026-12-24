@@ -95,6 +95,10 @@ a { color: inherit; }
   .top nav a { font-size: .64rem; letter-spacing: .04em; }
   html { scroll-padding-top: 96px; }
 }
+@media (max-width: 350px) {
+  .top nav { gap: 4px; }
+  .top nav a { letter-spacing: 0; }
+}
 
 /* ---------- Top bar extras ---------- */
 .talk {
