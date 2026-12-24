@@ -66,6 +66,7 @@
       var behind = d.x > text.left - at.left - 10 && d.x < text.right - at.left && d.y > text.top - at.top && d.y < text.bottom - at.top;
       d.fade = behind ? .16 : .5;
     });
+    paint(performance.now());   // resizing a canvas clears it, so redraw before the browser shows it
     wake();
   }
 
@@ -83,7 +84,14 @@
     var target = goal(now);
     progress += (target - progress) * (still ? 1 : 1 - Math.exp(-dt / 220));
     if (Math.abs(target - progress) < .002) progress = target;
+    var moving = paint(now);
+    // Sorted and untouched: nothing left to draw until something changes.
+    if (progress === 1 && target === 1 && !moving && !pointer) { running = false; return; }
+    requestAnimationFrame(frame);
+  }
 
+  // Draws every dot at the current progress. Returns true while any dot is still being pushed.
+  function paint(now) {
     ctx.clearRect(0, 0, width, height);
     var moving = false;
     for (var n = 0; n < dots.length; n++) {
@@ -107,9 +115,7 @@
       ctx.fillStyle = 'rgb(' + Math.round(a[0] + (done[0] - a[0]) * t) + ',' + Math.round(a[1] + (done[1] - a[1]) * t) + ',' + Math.round(a[2] + (done[2] - a[2]) * t) + ')';
       ctx.fillRect(x + d.dx, y + d.dy, SIZE, SIZE);
     }
-    // Sorted and untouched: nothing left to draw until something changes.
-    if (progress === 1 && target === 1 && !moving && !pointer) { running = false; return; }
-    requestAnimationFrame(frame);
+    return moving;
   }
   function wake() {
     if (running || !visible) return;
@@ -132,7 +138,7 @@
     addEventListener('scroll', wake, { passive: true });
   }
   if ('IntersectionObserver' in window) {
-    new IntersectionObserver(function (es) { visible = es[0].isIntersecting; wake(); }).observe(hero);
+    new IntersectionObserver(function (es) { visible = es[es.length - 1].isIntersecting; wake(); }).observe(hero);
   }
   if ('ResizeObserver' in window) new ResizeObserver(layout).observe(hero);
   else addEventListener('resize', layout);
