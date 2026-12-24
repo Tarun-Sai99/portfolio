@@ -22,10 +22,11 @@ Fonts load from Google Fonts. Offline, the page falls back to Georgia and system
 | `photo.png` | Portrait shown in About. Replace the file (keep the name) to change it |
 | `og.png` | Preview image shown when the link is shared on LinkedIn, WhatsApp, etc. |
 | `dots.js` | Hero dots that sort into the rows-per-project chart |
+| `notebooks.js` | The “Open the notebook” spreads, one entry per project. Edit the text at the top of the file |
 
 Each project cover is an inline SVG chart in `index.html`, coloured by the `.cover` rules in `style.css`.
 
-When you change `style.css`, `script.js` or `dots.js`, raise the `?v=` number on their links in `index.html` so returning visitors get the new version.
+When you change `style.css`, `script.js`, `dots.js` or `notebooks.js`, raise the `?v=` number on their links in `index.html` so returning visitors get the new version.
 
 ## Design choices (adjust these)
 
