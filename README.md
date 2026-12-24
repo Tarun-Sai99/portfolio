@@ -21,7 +21,11 @@ Fonts load from Google Fonts. Offline, the page falls back to Georgia and system
 | `script.js` | Scroll reveal, theme toggle, footer year |
 | `photo.png` | Portrait shown in About. Replace the file (keep the name) to change it |
 | `og.png` | Preview image shown when the link is shared on LinkedIn, WhatsApp, etc. |
-| `images/` | Project thumbnails (WebP, about 30 KB each), one per project row |
+| `dots.js` | Hero dots that sort into the rows-per-project chart |
+
+Each project cover is an inline SVG chart in `index.html`, coloured by the `.cover` rules in `style.css`.
+
+When you change `style.css`, `script.js` or `dots.js`, raise the `?v=` number on their links in `index.html` so returning visitors get the new version.
 
 ## Design choices (adjust these)
 
