@@ -428,3 +428,27 @@ section { padding-block: clamp(48px, 6.5vw, 88px); }
   .pile { grid-column: 2; grid-row: 1 / 3; height: var(--pile, 12px); margin: 6px 0 0; border: 0; }
   .rows:not(.live) .pile { background-size: max(2px, calc(var(--rows) / 170653 * 100%)) 100%; }
 }
+
+/* ---------- Project covers: one real chart per project, drawn inline ---------- */
+.card-img .cover { display: block; width: 100%; height: 100%; }
+.cover { background: #111714; fill: #A9B3AD; font: 400 15px var(--sans); }
+.cover-cloak { background: #0B3524; fill: #BFD3C6; }
+.cover .t { font: 600 23px var(--serif); letter-spacing: -.01em; fill: #F1EEE4; }
+.cover .n { font: 600 21px var(--serif); fill: #F1EEE4; }
+.cover .b { font-weight: 600; }
+.cover .hi, .cover .n.hi { fill: #D4AF37; }
+.cover .lo { fill: #7FD0A5; }
+.cover .lo2 { fill: #2F9E69; }
+.cover .cream, .cover .ink { fill: #F1EEE4; }
+.cover .dim { fill: #2E3833; }
+.cover .miss { fill: none; stroke: #A9B3AD; stroke-width: 2.5; }
+.cover .grid { stroke: rgba(241,238,228,.16); }
+.cover .line { fill: none; stroke-width: 4; stroke-linejoin: round; stroke-linecap: round; }
+.cover .line.hi, .cover .mark.hi { stroke: #D4AF37; }
+.cover .line.lo { stroke: #7FD0A5; }
+.cover .mark { fill: none; stroke-width: 2.5; }
+.cover .mark.cream { stroke: #F1EEE4; }
+.cover .area { fill: #17663F; }
+.cover .l1 { fill: #1D7A4D; } .cover .l2 { fill: #155B3A; } .cover .l3 { fill: #0F452C; } .cover .l4 { fill: #0A2F1E; }
+.cover .on { fill: #0E1311; font: 600 21px var(--serif); }
+.cover .n2 { fill: #F1EEE4; font: 600 17px var(--serif); }
