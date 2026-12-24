@@ -456,3 +456,107 @@ section { padding-block: clamp(48px, 6.5vw, 88px); }
 .cover .l1 { fill: #1D7A4D; } .cover .l2 { fill: #155B3A; } .cover .l3 { fill: #0F452C; } .cover .l4 { fill: #0A2F1E; }
 .cover .on { fill: #0E1311; font: 600 21px var(--serif); }
 .cover .n2 { fill: #F1EEE4; font: 600 17px var(--serif); }
+
+/* ---------- Project notebooks (built by notebooks.js) ---------- */
+.nb-open {
+  align-self: flex-start; margin-top: 8px; padding: 10px 18px; cursor: pointer;
+  font: 600 .95rem var(--sans); color: var(--ink); background: transparent;
+  border: 1px solid var(--ink); border-radius: 4px; transition: background .2s, color .2s;
+}
+.nb-open:hover { background: var(--ink); color: var(--paper); }
+
+html:has(.nb[open]) { overflow: hidden; scrollbar-gutter: stable; }
+.nb {
+  --hand: "Kalam", "Segoe Print", "Bradley Hand", cursive;
+  --pen: #A67C12;                       /* gold ink, dark enough for parchment */
+  width: min(1120px, 100vw - 32px); max-width: none; max-height: calc(100dvh - 32px);
+  margin: auto; padding: 0; overflow: auto; overscroll-behavior: contain;
+  color: var(--ink); background: #0B3524; border: 0; border-radius: 10px;
+  box-shadow: 0 0 0 1px var(--gold), 0 30px 80px rgba(0,0,0,.5);
+}
+:root[data-theme="dark"] .nb { --pen: #D4AF37; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme]) .nb { --pen: #D4AF37; } }
+.nb::backdrop { background: rgba(6,20,14,.82); }
+.nb-book { padding: 12px 12px 0; }
+.nb-spread {
+  display: grid; border-radius: 3px;
+  background-color: var(--paper);
+  background-image:
+    linear-gradient(to right, var(--grid) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--grid) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+.nb-page { min-width: 0; padding: 32px clamp(20px, 4vw, 44px) 36px; }
+.nb-page h3 { font: 600 1.05rem/1.3 var(--sans); margin: 0; }
+.nb-title { font: 600 clamp(1.5rem, 3vw, 2rem)/1.15 var(--serif); letter-spacing: -.015em; margin: 0 0 20px; }
+.nb-title:focus { outline: none; }
+.nb-close {
+  position: sticky; z-index: 1; top: 12px; display: block; margin: 12px 12px -50px auto; padding: 8px 14px; cursor: pointer;
+  font: 600 .9rem var(--sans); color: var(--ink); background: var(--paper); border: 1px solid var(--rule); border-radius: 4px;
+}
+.nb-close:hover { border-color: var(--ink); }
+
+.nb-mess { list-style: none; margin: 6px 0 0; padding: 0; }
+.nb-mess li { padding: 12px 0; border-bottom: 1px solid var(--rule); }
+.nb-mess p { margin: 0; }
+.nb-where, .nb-why { font-size: .9rem; line-height: 1.45; color: var(--muted); }
+.nb-fix { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 16px; margin: 2px 0 !important; }
+.nb-was { font: 500 1rem/1.6 var(--mono); overflow-wrap: anywhere; }
+s.nb-was {
+  text-decoration: none;
+  background: linear-gradient(178deg, transparent 48%, var(--pen) 48%, var(--pen) 56%, transparent 56%) 0 50% / 100% 100% no-repeat;
+}
+.nb-now { font: 400 1.35rem/1.4 var(--hand); color: var(--accent); }
+.nb-cap { font-size: .9rem; color: var(--muted); margin: 20px 0 6px; }
+.nb-code {
+  margin: 0; padding: 12px 14px; white-space: pre-wrap; overflow-wrap: anywhere; font: 400 .84rem/1.6 var(--mono);
+  color: #EEF0EA; background: #111714; border: 1px solid var(--rule); border-radius: 4px;
+}
+
+.nb-ask { font: 600 clamp(1.35rem, 2.6vw, 1.7rem)/1.25 var(--serif) !important; letter-spacing: -.01em; }
+.nb-sums { margin: 22px 0 0; }
+.nb-sums div { display: grid; grid-template-columns: 1fr auto; gap: 0 20px; align-items: end; padding: 8px 0; border-bottom: 1px dashed var(--rule); }
+.nb-sums dt { font-size: .9rem; color: var(--muted); }
+.nb-sums dd { margin: 0; }
+.nb-sum { font: 400 1.2rem/1.4 var(--hand); }
+.nb-res { grid-column: 2; grid-row: 1 / 3; font: 600 1.35rem/1.3 var(--serif); font-variant-numeric: lining-nums tabular-nums; }
+.nb-answer { position: relative; width: fit-content; max-width: 100%; margin: 40px auto 34px; padding: 18px 44px; }
+.nb-answer span { font: 700 clamp(2.1rem, 5vw, 3.1rem)/1.1 var(--hand); }
+.nb-answer svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
+.nb-answer path { fill: none; stroke: var(--gold); stroke-width: 3.5; stroke-linecap: round; stroke-dasharray: 1; }
+.nb-means { margin: 0; font-size: 1.1rem; line-height: 1.55; }
+.nb-limit { margin-top: 24px; padding-top: 18px; border-top: 1px solid var(--rule); }
+.nb-limit p { margin: 4px 0 0; color: var(--muted); }
+.nb-link { margin: 26px 0 0; }
+
+.nb-nav { display: flex; justify-content: space-between; gap: 12px; padding: 8px 4px 12px; }
+.nb-step { padding: 8px 10px; cursor: pointer; text-align: left; color: #F1EEE4; background: none; border: 0; border-radius: 4px; font: 600 .98rem/1.3 var(--sans); }
+.nb-step:last-child { text-align: right; }
+.nb-step small { display: block; font: 400 .82rem var(--sans); color: #BFD3C6; }
+.nb-step:hover span { text-decoration: underline; text-underline-offset: 4px; }
+.nb-nav :focus-visible { outline-color: var(--gold); }
+
+@media (min-width: 860px) {
+  .nb-spread { grid-template-columns: 1fr 1fr; }
+  /* the fold down the middle */
+  .nb-right { border-left: 1px solid var(--rule); background: linear-gradient(to right, rgba(0,0,0,.10), transparent 36px); }
+  .nb-page:first-child { background: linear-gradient(to left, rgba(0,0,0,.10), transparent 36px); }
+  .nb-right { padding-top: 84px; }
+}
+@media (max-width: 859px) {
+  .nb { width: 100vw; max-height: 100dvh; height: 100dvh; border-radius: 0; }
+  .nb-book { padding: 8px 8px 0; }
+  .nb-title { padding-right: 76px; }
+  .nb-right { border-top: 1px solid var(--rule); }
+  .nb-answer { padding: 18px 30px; }
+}
+
+/* Opening a notebook: cross out, correct, then circle the answer */
+@media (prefers-reduced-motion: no-preference) {
+  .nb[open] s.nb-was { animation: nb-strike .3s ease-out calc(.25s + var(--i) * .22s) backwards; }
+  .nb[open] .nb-now { animation: nb-write .35s ease-out calc(.42s + var(--i) * .22s) backwards; }
+  .nb[open] .nb-answer path { animation: nb-circle .8s ease-in-out 1.35s backwards; }
+}
+@keyframes nb-strike { from { background-size: 0 100%; } }
+@keyframes nb-write { from { clip-path: inset(0 100% 0 0); } to { clip-path: inset(0 -10% 0 0); } }
+@keyframes nb-circle { from { stroke-dashoffset: 1; } }
